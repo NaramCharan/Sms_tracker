@@ -5,3 +5,6 @@ all Indian Bank messages has Rs. or INR in it not rupees
 4.I am keeping the Merchants name cause model need to learn them aswell
 5.Kept maskfunction file in .gitignore cause it has people name and also their email id while masked .
 6.Made a fake mask function so people can see how i masked data
+7.Got date and person whom we paid to in separate columns using handwritten rules 
+8.Date fails when it is in different formate even though date is in message cause of different pattern
+9.Same applies for person also , if there is nan we convert it to Not Found

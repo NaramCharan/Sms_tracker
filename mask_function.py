@@ -23,4 +23,5 @@ class MASK_DATA:
         data['messages'] = data['messages'].str.replace('SARIKONDA AB.', 'NAME.', regex=True)
         data['messages'] = data['messages'].str.replace('MATTAPALLI K.', 'NAME.', regex=True)
         data['messages'] = data['messages'].str.replace('RUPESH KUMAR.', 'NAME.', regex=True)
+        data['messages'] = data['messages'].str.replace(r'(?<=RRN )\d+', lambda m: 'X' * len(m), regex=True)
         return data
