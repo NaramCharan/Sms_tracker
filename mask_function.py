@@ -23,5 +23,9 @@ class MASK_DATA:
         data['messages'] = data['messages'].str.replace('SARIKONDA AB.', 'NAME.', regex=True)
         data['messages'] = data['messages'].str.replace('MATTAPALLI K.', 'NAME.', regex=True)
         data['messages'] = data['messages'].str.replace('RUPESH KUMAR.', 'NAME.', regex=True)
-        data['messages'] = data['messages'].str.replace(r'(?<=RRN )\d+', lambda m: 'X' * len(m), regex=True)
+        data['messages'] = data['messages'].str.replace(r'(?<=RRN )\d+', 'XXXXXXXXXXXX', regex=True)
+        data['messages'] = data['messages'].str.replace('Mrs Chandrakala Guntumadugu.', 'NAME.', regex=True)
+        data['messages'] = data['messages'].str.replace('SANKAR  GUNTAMADUGU.', 'NAME.', regex=True)
+        data['messages'] = data['messages'].str.replace('Sarikonda Abhyudaya.', 'NAME.', regex=True)
+        data['messages'] = data['messages'].str.replace('Rupesh  Kumar.', 'NAME.',
         return data

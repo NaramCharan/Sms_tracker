@@ -8,3 +8,6 @@ all Indian Bank messages has Rs. or INR in it not rupees
 7.Got date and person whom we paid to in separate columns using handwritten rules 
 8.Date fails when it is in different formate even though date is in message cause of different pattern
 9.Same applies for person also , if there is nan we convert it to Not Found
+10.Names are difficult cause in credited message name is placed different while in debited even though i have tried to get full name using fullstop as stopping point i am getting whole message so DistilBert will solve this messy name problem 
+11.Got 14 correct out of 20 around 0.7 accuracy using regex
+12.So we use DistilBert to get correct and fullname from message
