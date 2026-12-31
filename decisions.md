@@ -10,4 +10,8 @@ all Indian Bank messages has Rs. or INR in it not rupees
 9.Same applies for person also , if there is nan we convert it to Not Found
 10.Names are difficult cause in credited message name is placed different while in debited even though i have tried to get full name using fullstop as stopping point i am getting whole message so DistilBert will solve this messy name problem 
 11.Got 14 correct out of 20 around 0.7 accuracy using regex
-12.So we use DistilBert to get correct and fullname from message
+12.This is the baseline we should beat with other models 
+13. Labelling:
+        i:Split on spaces
+        ii:Split Rs.234.00 as Rs. and 234 so we can separate amount
+        iii:Split NAME. as NAME and . so we can get name of merchant 

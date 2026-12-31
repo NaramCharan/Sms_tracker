@@ -27,5 +27,5 @@ class MASK_DATA:
         data['messages'] = data['messages'].str.replace('Mrs Chandrakala Guntumadugu.', 'NAME.', regex=True)
         data['messages'] = data['messages'].str.replace('SANKAR  GUNTAMADUGU.', 'NAME.', regex=True)
         data['messages'] = data['messages'].str.replace('Sarikonda Abhyudaya.', 'NAME.', regex=True)
-        data['messages'] = data['messages'].str.replace('Rupesh  Kumar.', 'NAME.',
+        data['messages'] = data['messages'].str.replace('Rupesh  Kumar.', 'NAME.')
         return data
